@@ -80,7 +80,7 @@ Install Python (if not installed)
 
 Clone the repository:
 
-git clone https://github.com/yourusername/student-performance-tracker.git
+git clone https://github.com/AineBoaz/PYTHON-SELF-STUDY.git
 
 
 Follow the prompts in the terminal.
